@@ -1,16 +1,17 @@
 # hive_flutter
 
-A new Flutter project.
+A todo list app is built using flutter and hive as a database
+THE APP HAS A LOADING SCREEN AND TASK SCREEN
+YOU CAN ADD A TASK WITH A DATE
+YOU CAN ALSO DELETE TASK
+BELOW ARE SCREENSHOTS OF THE RESULTS SHOWING
 
-## Getting Started
+![CREATE TASK.jpg](assets/screenshots/CREATE%20TASK.jpg) HOW TASK IS ADDED
 
-This project is a starting point for a Flutter application.
+AND MY TODO LIST
+![MY TODO LIST.jpg](assets/screenshots/MY%20TODO%20LIST.jpg)
 
-A few resources to get you started if this is your first Flutter project:
+THE CREATOR OF THE APP IS 
+SULE SAADA OMEGA
+MATRIC NUMBER  BHU/24/04/05/0130
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.

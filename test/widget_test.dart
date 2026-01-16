@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:hive_app/main.dart'; // Ensure 'hive_app' matches your pubspec.yaml name
+import 'package:hive_app/main.dart';
 
 void main() {
   testWidgets('App should load', (WidgetTester tester) async {
